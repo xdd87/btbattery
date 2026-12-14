@@ -1,6 +1,6 @@
 # btbattery
 app that sits in your taskbar displaying media info,your bluetooth devices charge level and cpu,gpu,ram load 
-BarDeck — Bluetooth battery, player and volume on the taskbar (Windows 11 and 10)
+
 ==================================================================================
 
 WHAT IT IS
