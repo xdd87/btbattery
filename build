@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+set CSC=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+"%CSC%" /nologo /codepage:65001 /optimize+ /target:winexe /out:BtBattery.exe /r:System.dll /r:System.Core.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Management.dll BtBattery.cs SysSensors.cs
+if errorlevel 1 (echo Build failed) else (echo Done: BtBattery.exe)
+pause
