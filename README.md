@@ -1,6 +1,7 @@
 # btbattery
 app that sits in your taskbar displaying media info,your bluetooth devices charge level and cpu,gpu,ram load 
 
+BtBattery — Bluetooth battery, player and volume on the taskbar (Windows 11 and 10)
 ==================================================================================
 
 WHAT IT IS
@@ -27,20 +28,20 @@ REQUIREMENTS
 
 WHAT'S IN THE FOLDER
 --------------------
-  BarDeck.exe   — the ready-to-run program; this is what you launch.
-  BarDeck.cs    — the source code (you can open it in Notepad and see what it does).
-  build.bat     — rebuilds BarDeck.exe from the source code (only needed if the
+  BtBattery.exe   — the ready-to-run program; this is what you launch.
+  BtBattery.cs    — the source code (you can open it in Notepad and see what it does).
+  build.bat     — rebuilds BtBattery.exe from the source code (only needed if the
                   ready-made exe does not start).
   README.txt    — this guide.
 
 
 HOW TO START
 ------------
-1. Unpack the folder to a permanent place, for example "Documents\BarDeck".
+1. Unpack the folder to a permanent place, for example "Documents\BtBattery".
    Do not run it from inside an archive and do not keep it in "Downloads": if the file
    is later deleted or moved, autostart will stop working.
 
-2. Double-click BarDeck.exe.
+2. Double-click BtBattery.exe.
    If Windows says "Windows protected your PC" (SmartScreen):
    click "More info" → "Run anyway". This happens with any program that has no digital
    signature; the program's code is right next to it, so you can check it.
@@ -49,9 +50,9 @@ HOW TO START
    arrow) there will be a blue icon with three stripes. Right-click it to open the menu,
    double-click it to open the settings.
 
-If the ready-made exe does not start: double-click build.bat. It will build BarDeck.exe
-with the compiler built into Windows (you should see "Done: BarDeck.exe"), then run
-BarDeck.exe.
+If the ready-made exe does not start: double-click build.bat. It will build BtBattery.exe
+with the compiler built into Windows (you should see "Done: BtBattery.exe"), then run
+BtBattery.exe.
 
 
 HOW TO USE
@@ -144,7 +145,7 @@ IF SOMETHING DOES NOT WORK
     It is most likely locked: right-click the bar → Unlock position.
   • It is already running but nothing is visible.
     The program runs as a single instance only. Check the tray icon (behind the "^" arrow)
-    or close BarDeck.exe in Task Manager (Ctrl+Shift+Esc) and start it again.
+    or close BtBattery.exe in Task Manager (Ctrl+Shift+Esc) and start it again.
 
 
 HOW TO UNINSTALL
@@ -152,4 +153,4 @@ HOW TO UNINSTALL
   1. Settings → Run at startup (uncheck it if it was checked) → Exit in the tray menu.
   2. Delete the program's folder.
   3. Optional: the settings are stored in the registry, under
-     HKEY_CURRENT_USER\Software\BarDeck (a couple of bytes, you can leave it).
+     HKEY_CURRENT_USER\Software\BtBattery (a couple of bytes, you can leave it).
