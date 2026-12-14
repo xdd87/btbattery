@@ -1,5 +1,6 @@
 # btbattery
 app that sits in your taskbar displaying media info,your bluetooth devices charge level and cpu,gpu,ram load 
+!!!!!i couldnt figure out how to add exe here,so download .cs and build in one folder and launch build,after that exe will appear in the same folder!!!!!
 
 BtBattery — Bluetooth battery, player and volume on the taskbar (Windows 11 and 10)
 ==================================================================================
@@ -49,6 +50,7 @@ HOW TO START
 3. A bar will appear, and in the tray (the area near the clock, possibly behind the "^"
    arrow) there will be a blue icon with three stripes. Right-click it to open the menu,
    double-click it to open the settings.
+   P.S i couldnt figure out how to add exe here,so download .cs and build in one folder and launch build,after that exe will appear in the same folder
 
 If the ready-made exe does not start: double-click build.bat. It will build BtBattery.exe
 with the compiler built into Windows (you should see "Done: BtBattery.exe"), then run
